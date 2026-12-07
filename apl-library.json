@@ -1,0 +1,20 @@
+{
+  "name": "rios_core",
+  "package": "rios.core",
+  "version": "1.0.0",
+  "title": "مكتبة rios_core — مكتبة rios للغة APL للغة APL",
+  "description": "مكتبة rios للغة APL. كلمات عربية للغة APL تلف حزمة rios.",
+  "entry": "rios_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rios.core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rios_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rios_core"
+}
